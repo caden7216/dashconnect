@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DashConnect | API Dashboard</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>DashConnect</h1>
+      <p>Eight mini apps, each one pulling live data from a different public API.</p>
+    </header>
+
+    <!-- Each card is one mini app. JavaScript fills in the .content div. -->
+    <main class="dashboard">
+      <!-- 1. Dog -->
+      <section class="card">
+        <h2>🐶 Random Dog</h2>
+        <div class="content" id="dog-content">Loading...</div>
+        <button id="dog-button">New Dog</button>
+      </section>
+
+      <!-- 2. Cat -->
+      <section class="card">
+        <h2>🐱 Random Cat</h2>
+        <div class="content" id="cat-content">Loading...</div>
+        <button id="cat-button">New Cat</button>
+      </section>
+
+      <!-- 3. Weather -->
+      <section class="card">
+        <h2>🌤️ Weather</h2>
+        <div class="content" id="weather-content">Loading...</div>
+        <button id="weather-button">Refresh</button>
+      </section>
+
+      <!-- 4. Currency -->
+      <section class="card">
+        <h2>💱 USD to EUR</h2>
+        <div class="content" id="currency-content">Loading...</div>
+        <button id="currency-button">Refresh</button>
+      </section>
+
+      <!-- 5. TV Show -->
+      <section class="card">
+        <h2>🎬 Random TV Show</h2>
+        <div class="content" id="show-content">Loading...</div>
+        <button id="show-button">Another Show</button>
+      </section>
+
+      <!-- 6. GitHub user (has a search box) -->
+      <section class="card">
+        <h2>🧑‍💻 GitHub User</h2>
+        <div class="content" id="github-content">Loading...</div>
+        <div class="search-row">
+          <input type="text" id="github-input" placeholder="Enter a username" />
+          <button id="github-button">Search</button>
+        </div>
+      </section>
+
+      <!-- 7. Joke -->
+      <section class="card">
+        <h2>😂 Programming Joke</h2>
+        <div class="content" id="joke-content">Loading...</div>
+        <button id="joke-button">New Joke</button>
+      </section>
+
+      <!-- 8. My pick: Pokemon -->
+      <section class="card">
+        <h2>⚡ Random Pokémon</h2>
+        <div class="content" id="pokemon-content">Loading...</div>
+        <button id="pokemon-button">Catch Another</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built by Caden Ahir for the Coding Temple JavaScript final project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,157 @@
+/* ===== DashConnect styles ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f6fa;
+  color: #22262e;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  padding: 40px 20px 30px;
+  text-align: center;
+  background-color: #1f2a44;
+  color: #ffffff;
+}
+
+header h1 {
+  font-size: 34px;
+  margin-bottom: 6px;
+}
+
+header p {
+  color: #b9c2d6;
+  font-size: 15px;
+}
+
+/* ===== The grid of mini apps ===== */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1150px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  padding: 18px;
+  border: 1px solid #e0e4ec;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(31, 42, 68, 0.08);
+}
+
+.card h2 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+/* the part JavaScript fills in */
+.content {
+  flex-grow: 1;
+  min-height: 170px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #4a5162;
+  text-align: center;
+}
+
+.content img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* big number for the weather and currency cards */
+.big {
+  display: block;
+  font-size: 34px;
+  font-weight: bold;
+  color: #1f2a44;
+  margin: 24px 0 6px;
+}
+
+.joke-text {
+  text-align: left;
+  white-space: pre-line;
+}
+
+/* the GitHub profile card */
+.profile img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+}
+
+.profile strong {
+  display: block;
+  font-size: 16px;
+  color: #1f2a44;
+}
+
+/* small grey label under a result */
+.label {
+  display: block;
+  font-size: 12px;
+  color: #8b93a5;
+}
+
+.error {
+  color: #c62828;
+}
+
+/* ===== Buttons and the search box ===== */
+button {
+  padding: 10px 14px;
+  background-color: #3457b2;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #27418a;
+}
+
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+.search-row input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccd2de;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.search-row input:focus {
+  outline: 2px solid #3457b2;
+}
+
+footer {
+  padding: 24px 20px 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #8b93a5;
+}
+
+/* ===== Phones ===== */
+@media (max-width: 600px) {
+  header h1 { font-size: 26px; }
+  .dashboard { gap: 14px; }
+}
